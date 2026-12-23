@@ -17,7 +17,7 @@ const ACTIVITY_BARS = [48, 60];
 const ACTIVITY_WEIGHT = 0.0625;
 const ACTIVITY_HOLD = 6;
 const MAX_SLIPPAGE_BPS = 600;
-const MIN_DELTA_FRACTION = 0.02;
+const MIN_DELTA_FRACTION = 0.005;
 const DRAWDOWN_CUT = 0.18;
 
 const closes = new Map<string, number[]>();
