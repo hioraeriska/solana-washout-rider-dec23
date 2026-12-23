@@ -1,6 +1,7 @@
 # Solana Washout Rider
 
 Deterministic hourly trading bot for the make.fun Solana bars replay.
+Bounty: https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e
 
 Strategy: causal washout-dip entries after a deep 24h drop that has stopped
 falling, held up to 24h with take-profit and stop-loss exits; a momentum
